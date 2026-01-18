@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جمعية رعاية الأيتام الخيرية - التبرع</title>
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="mainTitle">ساهم الآن</h1>
+        <button class="donation-type-btn" onclick="showTypeInput()">نوع التبرع</button>
+
+        <div class="type-input-section" id="typeInputSection">
+            <textarea class="type-input" id="donationType" rows="3" placeholder="اكتب نوع التبرع الذي تريده..." oninput="showCompleteBtn()"></textarea>
+            <button class="complete-btn" id="completeBtn" onclick="showPhoneSection()">أكمل</button>
+        </div>
+
+        <div class="phone-section" id="phoneSection">
+            <input type="tel" class="phone-input" id="phone" placeholder="أدخل رقم هاتفك" required>
+            <button class="send-btn" onclick="sendDonation()">إرسال</button>
+        </div>
+
+        <div class="success" id="success">
+            <div class="checkmark-pro">
+                <div class="checkmark-glow"></div>
+            </div>
+            <div class="success-text-final">
+                نشكرك على المساعدة<br>سنتواصل معك قريباً
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        جميع الحقوق محفوظة © لجمعية رعاية الأيتام الخيرية
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
